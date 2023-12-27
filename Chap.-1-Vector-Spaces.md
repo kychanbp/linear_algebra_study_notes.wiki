@@ -7,3 +7,21 @@ When I first started, I felt uncomfortable proofing something that looked elemen
 $$x = x+(z+v) = (x+z)+v = (y+z)+v = y+(z+v) = y$$
 
 We used (VS 4), (VS 3), and (VS 2) here.
+
+**Corollary 1** The vector $0$ described in (VS 3) is unique.
+This is a uniqueness proof. It is strongly suggested to read a book on proofwriting.
+
+Since it is a corollary, we should be able to use the above theorem. Let $0$ and $0'$ be two distinct vectors.
+$$0 + 0' = 0' + 0$$
+
+By Theorem 1.1, $0 = 0'$. Therefore $0$ is unique.
+
+**Corollary 2** The vector $y$ described in (VS 4) is unique.
+
+(VS 4) says, for each element $x$ in $V$ there exists an element $y$ in $V$ such that $x+y=0$. Let $y$, and $y'$ be two distinct vectors. Since $0$ is unique, 
+
+$$x+y = x+y'$$
+
+By Theorem 1.1, $y=y'$.
+
+
