@@ -24,4 +24,13 @@ $$x+y = x+y'$$
 
 By Theorem 1.1, $y=y'$.
 
+## Theorem 1.2
+In any vector space $V$, the following statements are true:
+* (a) $0x=0$ for each $x \in V$
+* (b)
+* (c)
+
+To be honest, proving (a) was not easy if I didn't look at the proof. Turns out, to prove it, we need to use theorem 1.1
+$$0x + 0x = (0+0)x = 0x = 0x + 0 = 0$$
+
 
