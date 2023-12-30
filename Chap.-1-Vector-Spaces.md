@@ -1,4 +1,17 @@
 # Section 1.2 Vector Spaces
+## Definition
+A vector space $V$ over a field $F$ consists of a set on which two operations (called addition and multiplication respectively) are defined so that for each pair of elements $x$, $y$, in $V$ there is a unique element $x+y$ in $V$, and for each element $a$ in $F$ and each element $x$ in $V$ there is a unique element $ax$ in $V$, such that the following conditions hold.
+- (VS 1) For all $x$, $y$ in $V$, $x+y = y+x$
+- (VS 2) For all $x,y,z$ in $V$, $(x+y)+z = x+(y+z)$
+- (VS 3) There exists an element in $V$ denoted $0$ such that $x+0=x$ for each $x$ in $V$
+- (VS 4) For each element $x$ in $V$ there exists an element $y$ in $V$ such that $x+y=0$
+- (VS 5) For each element $x$ in $V$, $1x=x$
+- (VS 6) For each pair of element $a,b$ in $F$ and each element $x$ in $V$, $(ab)x=a(bx)$
+- (VS 7) For each element $a$ in $F$ and each pair of elements $x,y$ in $V$, $a(x+y)=ax+ay$
+- (VS 8) For each element $a,b$ in $F$ and each element $x$ in $V$, $(a+b)x = ax + bx$
+
+How can I remember all these? They are like muscle memory. It is surprising how many assumptions we have made when doing elementary algebra. The trick I used to remember them was categorisation. (VS1) and (VS2) are related to addiction. They said the order of the operands and operations do not matter. One interesting example is Rock-Paper-Scissors. The order of operands does not matter, for rock-paper = paper-rock. However, the order of operations does matter, for (rock-paper)-scissors $\neq$ rock-(paper-scissors). (VS3), (VS4), (VS5) are related to $0$ and $1$. They said $0$ exists, the inverse of $x$ exists, and $1$ does nothing to $x$. Finally, (VS 6), (VS 7) and (VS 8) are about multiplication and the relationship between multiplication and addition. They said the order of multiplication does not matter, and that multiplication can be distributed.
+
 ## Theorem 1.1 (Cancellation Law for Vector Addition)
 If $x$, $y$, and $z$ are vectors in a vector space $V$ such that $x+z = y+z$, then $x=y$.
 
