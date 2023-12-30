@@ -56,3 +56,23 @@ The book uses *In particular* to give an example: $(-1)x = -x$. Knowing this $(-
 
 It took me some time to prove (C). I know we need to use the cancellation law. But I didn't manage to find a way. In fact the answer is simple: $a0 = a(0+0) = a0 + a0$. Then $a0 = 0$.
 
+# Section 1.3 Subspaces
+## Definition
+A subset $W$ of a vector space $V$ over a field $F$ is called a **subspace** of $V$ if $W$ is itself a vector space over $F$ with the operations of addition and scalar multiplication on $V$.
+
+It is not necessary to verify all the axioms of a vector space. Because properties (VS1), (VS2), (VS5), (VS 6), (VS 7) and (VS 8) hold for all vectors in the vector space. These properties automatically hold for all vectors in any subset. If you cannot see it, just look closer. Those properties are not related to the internal structure. So, to prove a subset is a subspace, we only need to verify (VS3) and (VS4), and also the subset is closed under addition and scalar multiplication. In the defintion of a vector space, the Authur mentioned them in the first paragraph, although not using the exact technical terms.
+
+## Theorem 1.3
+The theorem shows that the zero vector of $W$ must be the same as the zero vector of $V$, and that the additive inverse property is redundant.
+
+Let $V$ be a vector space and let $W$ be a nonempty subset of $V$. Then $W$ is a subspace of $V$ if and only if the following conditions hold.
+- (a) $0 \in W$ 
+- (b) $x+y \in W$ whenever $x$ and $y$ are in $W$
+- (c) $cx \in W$ whenever $c$ is a scalar and $x$ is in $W$
+
+Proof. If $W$ is a subspace of $V$, then $W$ is a vector space. So (b), (c) hold. There exists a vector $0' \in W$ such that $x+0' = x$ for each $x \in W$. But also $x+0=x$. By the Cancellation Theorem, $0' = 0$. So (a) holds.
+
+Conversely, suppose (a), (b), (c) hold. If the additive inverse of each vectors in $W$ lines in $W$, $W$ is a vector space of $V$. But if $x \in W$, then $-x \in W$ by (c) and Theorem 1.2. So $W$ is a subspace of $V$.
+
+## Theorem 1.4
+Any intersection of subspaces of a vector space $V$ is a subspace of $V$.
