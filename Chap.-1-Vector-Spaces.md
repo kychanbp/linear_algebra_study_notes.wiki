@@ -96,3 +96,20 @@ Recall Theorem 1.3. If the span of a subset ($S$) of a vector space $V$ is a sub
 - if $x \in span(S)$, and $c$ is a scalar, then $cx \in span(S)$
 
 For the second part, let $W$ be the subspace, since $S\subseteq W$, if $w \in span(S)$, then $c_1w_1 + c_2w_2+...+c_nw_n \in W$ by the definition of subspace. So $span(S) \subseteq W$.
+
+# Section 1.5 Linear Dependence and Linear Independence
+## Definition
+A subset $S$ of a vector space $V$ over a field $F$ is called **linearly dependent** if there exists a finite number of distinct vectors $v_1, v_2, \dots, v_n$ in $S$ and scalars $a_1, a_2, \dots, a_n$ in $F$, not all zero, such that $a_1v_1 + a_2v_2 + \dots + a_nv_n = 0$. If $S$ is not linearly dependent, then $S$ is called **linearly independent**.
+
+The reason why we check whether the scalars of the equation is to save  ourselves some work from solving several different system of linear equations to determine whether each vector is a combination of the others.
+
+## Theorem 1.6
+Let $V$ be a vectr space,and let $S_1 \subseteq S_2 \subseteq V$. If $S_1$ is linearly dependent, then $S_2$ is linearly dependent.
+
+**Corollary**
+Let $V$ be a vector space, and let $S_1 \subseteq S_2 \subseteq V$. If $S_2$ is linearly independent, then $S_1$ is linearly independent.
+
+## Theorem 1.7
+Let $S$ be a linearly independent subset of a vector space $V$, and let $v$ be a vector in $V$ that is not in $S$. Then $S \cup \{v\}$ is linearly dependent if and only if $v \in span(S)$.
+
+The theorem basically says by removing the vector $v$ from $S \cup \{v\}$, we get the same span as $S$ if $v$ can be written as a combination of vectors in $S$.
