@@ -60,7 +60,7 @@ It took me some time to prove (C). I know we need to use the cancellation law. B
 ## Definition
 A subset $W$ of a vector space $V$ over a field $F$ is called a **subspace** of $V$ if $W$ is itself a vector space over $F$ with the operations of addition and scalar multiplication on $V$.
 
-It is not necessary to verify all the axioms of a vector space. Because properties (VS1), (VS2), (VS5), (VS 6), (VS 7) and (VS 8) hold for all vectors in the vector space. These properties automatically hold for all vectors in any subset. If you cannot see it, just look closer. Those properties are not related to the internal structure. So, to prove a subset is a subspace, we only need to verify (VS3) and (VS4), and also the subset is closed under addition and scalar multiplication. In the defintion of a vector space, the Authur mentioned them in the first paragraph, although not using the exact technical terms.
+It is not necessary to verify all the axioms of a vector space. Because properties (VS1), (VS2), (VS5), (VS 6), (VS 7) and (VS 8) hold for all vectors in the vector space. These properties automatically hold for all vectors in any subset. If you cannot see it, just look closer. Those properties are not related to the internal structure. So, to prove a subset is a subspace, we only need to verify (VS3) and (VS4), and also the subset is closed under addition and scalar multiplication. In the defintion of a vector space, the Author mentioned them in the first paragraph, although not using the exact technical terms.
 
 ## Theorem 1.3
 The theorem shows that the zero vector of $W$ must be the same as the zero vector of $V$, and that the additive inverse property is redundant.
@@ -76,3 +76,23 @@ Conversely, suppose (a), (b), (c) hold. If the additive inverse of each vectors 
 
 ## Theorem 1.4
 Any intersection of subspaces of a vector space $V$ is a subspace of $V$.
+
+This theorem shows how to form a new subspace from other subspaces.
+
+# Section 1.4 Linear Combinations and Systems of Linear Equations
+## Definition
+Let $V$ be a vector space over a field $F$ and let $S$ be a nonempty subset of $V$. A vector $v$ in $V$ is called a **linear combination** of the vectors in $S$ if there exists a finite number of vectors $v_1, v_2, \dots, v_n$ in $S$ and scalars $a_1, a_2, \dots, a_n$ in $F$ such that $v = a_1v_1 + a_2v_2 + \dots + a_nv_n$. The set of all linear combinations of the vectors in $S$ is denoted by $span(S)$. For convenience, we define $span(\emptyset) = \{0\}$.
+
+The question of determining whether a vector can be expressed as a linear combination of other vectors can often be reduced to the problem of solving a system of linear equations. For example, to determine if the vector $(2,6,8)$ is a linear combination of the vectors $u_1 = (1,2,1)$, $u_2 = (-2,-4,-2)$, $u_3 = (0,2,3)$, $u_4 = (2,0,-3)$, and $u_5=(-3,8,16)$, we need to solve the system of linear equations $(2,6,8) = a_1(1,2,1) + a_2(-2,-4,-2) + a_3(0,2,3) + a_4(2,0,-3) + a_5(-3,8,16)$.
+
+## Theorem 1.5
+The span of any subset of a vector space $V$ is a subspace of $V$. Moreover, any subspace of $V$ that contains the subset must also contain the span of the subset.
+
+The language here may be confusing. The first part talks about the span of a subset of a vector space. The secon part talks about the subspace of subset.
+
+Recall Theorem 1.3. If the span of a subset ($S$) of a vector space $V$ is a subspace of $V$, then the $span(S)$ must:
+- contain $0$
+- if $x,y \in span(S)$, then $x+y \in span(S)$
+- if $x \in span(S)$, and $c$ is a scalar, then $cx \in span(S)$
+
+For the second part, let $W$ be the subspace, since $S\subseteq W$, if $w \in span(S)$, then $c_1w_1 + c_2w_2+...+c_nw_n \in W$ by the definition of subspace. So $span(S) \subseteq W$.
